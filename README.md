@@ -1,5 +1,7 @@
-# Vanessa Aristizabal
+# ECO-SYS Boot Integrity Monitor
 
-![ Vanessa Aristizabal ](https://github.com/vanessamarely.png?size=200)
+**Domain:** Firmware, operating systems, and binaries
 
-GitHub profile: https://github.com/vanessamarely
+**Project concept:** Improve inventory, validation, integrity checks, diagnostics, and lifecycle management for system artifacts.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
