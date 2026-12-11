@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-boot-integrity-monitor",
+  "iv": "LHz1eOCIUwrEqbBi",
+  "authTag": "MVhYWFfElvsy1hrRsGTEyg",
+  "ciphertext": "NZrofUW0YNoK0ns3FFLm0jbq_5Qr0KL_l7bWVP6pZKO3f6LX25V3Q9_aOOYO9LPZti0-r2hBK6QYa9QrNcuyhjc7i9ASJFZasOmqWPuwTX4ncbZPhwjq2C-vxpAPVvJzpPEkriA63LaPeO5_QQN1awrgItXxBqSa6Yx3-aK0VLs4wgr93ct5SMaHBiT9W7OtSmyT7sJTbVTH4Cr66yq7LVuOwpPun3UO08BcyLXymw9Woh17FbJDHfyz-iCPoA-2wtMiISZ_JpnlbO2A8J-UwK7xkyzvIDYKVrLnfm7VfZeKTllTm2dLG0WVdK8JRdNhDia3iCN62fKyk4qKbAVvKabZOwXT98Tc22UvcPV-uSIDG9MSTk8x36V8QqOlB6Ny4X4s2MToEkQjUOD6l5fw0dlutPTXVs97VGILnzSjxE8xHpGCshU4-7IMBNIodTNwbgUuOxkFE-HSxqpJAPMWPDDb5XdHdYLY-0jWcXR6fENYjnqvrsdfxQSLtYSEHGQW9pWxWBOOOXEHXUcROvSxkTI6rltC_rrjmJVySEwL1v7Zg9fw_oi4oSXW_qwiTmMUoE4tFG2xc3wglEX87yw6emK0k5OOThPRhLZIrGsCbllk3PQI4BSNIwb5tAPFTv3Y0JC_yWZztj_mw2eH5xm14uPiJ74652wKZd8KqhKROIZui4ocKhAVx_83KP_rR12Jx8pj7OiJbJlWxqZivuibPfFBFufqsWNr2qfaGmsvdN7nlxerBoGswvhDoTZH0mAhE6IHQw",
+  "encryptedAt": "2026-12-11T05:25:04.358Z"
+}
