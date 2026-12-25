@@ -1,5 +1,5 @@
 {
-  "name": "eco-boot-integrity-monitor",
+  "name": "@eco/boot-integrity-monitor",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
